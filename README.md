@@ -2,18 +2,23 @@ Touchless Desktop Assistant
 
 About the Project
 
-Touchless Desktop Assistant is a Python-based project designed to help users interact with a computer using touchless controls.
+Touchless Desktop Assistant is a Python-based project that allows users to control their computer without physically touching the keyboard or mouse. It uses hand gestures and voice commands to perform different computer operations.
+
+Features
+	•	Control computer using hand gestures.
+	•	Perform operations using voice commands.
+	•	Touchless interaction with the desktop.
+	•	Easy and convenient computer control.
 
 Technologies Used
 	•	Python
-
-Features
-	•	Touchless desktop interaction
-	•	Easy-to-use interface
+	•	OpenCV
+	•	MediaPipe
+	•	Speech Recognition
 
 Project Purpose
 
-The main purpose of this project is to make desktop interaction easier and more convenient.
+The main goal of this project is to make computer interaction easier and more convenient through hand gestures and voice commands.
 
 Developer
 
